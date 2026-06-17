@@ -25,9 +25,9 @@ OpenSearch components build using Java 21 at a minimum. This means you must have
 To build from the command line, use `./gradlew`.
 
 ```
-./gradlew clean
-./gradlew build
-./gradlew publishToMavenLocal
+./gradlew --console=plain clean
+./gradlew --console=plain build
+./gradlew --console=plain publishToMavenLocal
 ```
 
 ### Using IntelliJ IDEA
