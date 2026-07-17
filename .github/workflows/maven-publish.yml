@@ -43,4 +43,4 @@ jobs:
 
       - name: publish snapshots to maven
         run: |
-          ./gradlew publishShadowPublicationToSnapshotsRepository
+          ./gradlew --console=plain publishShadowPublicationToSnapshotsRepository

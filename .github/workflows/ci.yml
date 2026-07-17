@@ -48,8 +48,8 @@ jobs:
       - name: Build and Test
         run: |
           chown -R 1000:1000 `pwd`
-          su `id -un 1000` -c "./gradlew build &&
-                               ./gradlew publishToMavenLocal"
+          su `id -un 1000` -c "./gradlew --console=plain build &&
+                               ./gradlew --console=plain publishToMavenLocal"
           
       - name: Upload Coverage Report
         uses: codecov/codecov-action@29386c70ef20e286228c72b668a06fd0e8399192 # v1
@@ -77,11 +77,11 @@ jobs:
 
       - name: Build and Test
         run: |
-          ./gradlew build
+          ./gradlew --console=plain build
 
       - name: Publish to Maven Local
         run: |
-          ./gradlew publishToMavenLocal
+          ./gradlew --console=plain publishToMavenLocal
           
       - name: Upload Coverage Report
         uses: codecov/codecov-action@29386c70ef20e286228c72b668a06fd0e8399192 # v1
